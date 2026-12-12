@@ -1,0 +1,227 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ARTORA - Workshop Desain Grafis</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+<header class="navbar">
+  <a href="index.html" class="logo">ARTORA<span>.</span></a>
+
+  <nav>
+    <a href="index.html" class="active">Beranda</a>
+    <a href="jadwal.html">Jadwal</a>
+    <a href="pendaftaran.html">Pendaftaran</a>
+    <a href="peserta.html">Peserta</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- BERANDA -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Temukan Ide.<br><em>Ciptakan Karya.</em></h1>
+
+      <p class="hero-desc">
+        Saatnya mengembangkan kreativitas dan mengenal dunia desain grafis
+        melalui pengalaman workshop yang inspiratif dan menyenangkan.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="pendaftaran.html" class="btn">Daftar Sekarang ↗</a>
+        <a href="jadwal.html" class="btn-outline">Lihat Jadwal</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- COUNTDOWN -->
+  <section class="countdown-section">
+    <h2>Waktunya semakin <em>dekat.</em></h2>
+    <p class="countdown-desc">Menuju ARTORA Creative Workshop</p>
+
+    <div class="countdown-grid">
+      <div class="countdown-box">
+        <strong id="days">00</strong>
+        <span>Hari</span>
+      </div>
+      <div class="countdown-box">
+        <strong id="hours">00</strong>
+        <span>Jam</span>
+      </div>
+      <div class="countdown-box">
+        <strong id="minutes">00</strong>
+        <span>Menit</span>
+      </div>
+      <div class="countdown-box">
+        <strong id="seconds">00</strong>
+        <span>Detik</span>
+      </div>
+    </div>
+
+    <p id="countdownMessage" class="countdown-message">
+      20 Desember 2026 · 09.00 WIB · Tangerang
+    </p>
+  </section>
+
+  <!-- TENTANG -->
+  <section class="about section" id="tentang">
+    <h2>Ruang Untuk <em>Bereksperimen.</em></h2>
+
+    <p class="section-desc">
+      ARTORA merupakan workshop desain grafis yang ditujukan untuk siapa saja
+      yang ingin mengenal dunia desain visual. Peserta akan mempelajari prinsip
+      desain, warna, tipografi, serta praktik membuat poster sederhana.
+    </p>
+
+    <div class="feature-grid">
+      <article class="feature-card">
+        <span>01</span>
+        <h3>Belajar Desain</h3>
+        <p>Mengenal dasar desain grafis, komposisi, warna, dan tipografi.</p>
+      </article>
+
+      <article class="feature-card">
+        <span>02</span>
+        <h3>Praktik Kreatif</h3>
+        <p>Mengembangkan ide menjadi karya visual yang menarik.</p>
+      </article>
+
+      <article class="feature-card">
+        <span>03</span>
+        <h3>Pengalaman Baru</h3>
+        <p>Bertukar ide dan pengalaman bersama peserta lainnya.</p>
+      </article>
+    </div>
+  </section>
+
+<!-- GALERI KARYA ARTORA -->
+<section class="section gallery-section" id="galeri">
+
+  <div class="gallery-heading">
+    <p class="eyebrow">ARTORA CREATIVE GALLERY</p>
+    <h2>Kreativitas dalam <em>Setiap Karya.</em></h2>
+    <p class="section-desc">
+      Jelajahi berbagai inspirasi desain dan karya visual
+      yang menggambarkan kreativitas bersama ARTORA.
+    </p>
+  </div>
+
+  <div class="gallery-grid">
+
+    <!-- KARYA 1 -->
+    <div class="gallery-card">
+      <div class="art-poster">
+        <span>CREATE<br>YOUR<br>IDEA.</span>
+        <small>ARTORA · POSTER DESIGN</small>
+      </div>
+      <h3>Poster Design</h3>
+      <p>Desain poster kreatif dan komunikatif.</p>
+    </div>
+
+    <!-- KARYA 2 -->
+    <div class="gallery-card">
+      <div class="art-type">
+        <span class="type-big">Aa</span>
+        <span class="type-small">THE ART OF TYPE</span>
+        <small>ARTORA · TYPOGRAPHY</small>
+      </div>
+      <h3>Typography</h3>
+      <p>Eksplorasi huruf dan karakter visual.</p>
+    </div>
+
+    <!-- KARYA 3 -->
+    <div class="gallery-card">
+      <div class="art-color">
+        <div class="circle circle-one"></div>
+        <div class="circle circle-two"></div>
+        <div class="circle circle-three"></div>
+        <strong>COLOR<br>MATTERS.</strong>
+        <small>ARTORA · COLOR DESIGN</small>
+      </div>
+      <h3>Color Exploration</h3>
+      <p>Perpaduan warna dalam sebuah karya.</p>
+    </div>
+
+    <!-- KARYA 4 -->
+    <div class="gallery-card">
+      <div class="art-poster art-brand">
+        <span>YOUR<br>BRAND.<br>YOUR STORY.</span>
+        <small>ARTORA · BRAND IDENTITY</small>
+      </div>
+      <h3>Brand Identity</h3>
+      <p>Membangun identitas visual sebuah merek.</p>
+    </div>
+
+    <!-- KARYA 5 -->
+    <div class="gallery-card">
+      <div class="art-type art-editorial">
+        <span class="type-main">LESS<br>IS MORE.</span>
+        <span class="type-small">DESIGN WITH PURPOSE</span>
+        <small>ARTORA · EDITORIAL</small>
+      </div>
+      <h3>Editorial Design</h3>
+      <p>Komposisi teks dan tata letak visual.</p>
+    </div>
+
+    <!-- KARYA 6 -->
+    <div class="gallery-card">
+      <div class="art-color art-creative">
+        <div class="circle circle-four"></div>
+        <div class="circle circle-two"></div>
+        <strong>THINK<br>BEYOND.</strong>
+        <small>ARTORA · CREATIVE DESIGN</small>
+      </div>
+      <h3>Creative Design</h3>
+      <p>Eksplorasi ide menjadi karya visual.</p>
+    </div>
+
+  </div>
+
+</section>
+<!-- AKHIR GALERI ARTORA -->
+
+
+  <!-- FAQ -->
+  <section class="section faq">
+    <h2>Hal yang Perlu <em>Diketahui.</em></h2>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        Siapa yang boleh mengikuti workshop? <span>+</span>
+      </button>
+      <div class="faq-answer">
+        Workshop terbuka untuk pelajar, mahasiswa, dan siapa saja yang tertarik mempelajari desain grafis.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        Apakah harus memiliki pengalaman desain? <span>+</span>
+      </button>
+      <div class="faq-answer">
+        Tidak. Materi dimulai dari dasar sehingga pemula juga dapat mengikuti kegiatan.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        Bagaimana cara mendapatkan tiket? <span>+</span>
+      </button>
+      <div class="faq-answer">
+        Isi formulir pendaftaran pada halaman Pendaftaran dan pilih jenis tiket yang tersedia.
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

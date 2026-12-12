@@ -1,0 +1,218 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pendaftaran - ARTORA</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+  <a href="index.html" class="logo">ARTORA<span>.</span></a>
+
+  <nav>
+    <a href="index.html">Beranda</a>
+    <a href="jadwal.html">Jadwal</a>
+    <a href="pendaftaran.html" class="active">Pendaftaran</a>
+    <a href="peserta.html">Peserta</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- JUDUL HALAMAN -->
+  <section class="page-heading">
+    <p class="eyebrow">JOIN THE EXPERIENCE</p>
+    <h1>Jadilah Bagian dari <em>ARTORA.</em></h1>
+    <p>Daftarkan dirimu dan amankan tiket workshop sekarang.</p>
+  </section>
+
+  <!-- PILIHAN JENIS TIKET -->
+  <section class="ticket-options">
+    <div class="ticket-heading">
+      <p class="eyebrow">DESIGNDAY TICKETS</p>
+      <h2>Pilih Tiketmu.</h2>
+      <p>Pilih kategori tiket yang sesuai dengan statusmu.</p>
+    </div>
+
+    <div class="ticket-grid">
+
+      <!-- REGULAR -->
+      <div class="ticket-option-card">
+        <span class="ticket-label">REGULAR</span>
+        <h3>Rp75.000</h3>
+        <p class="ticket-desc">Untuk masyarakat umum.</p>
+
+        <div class="ticket-line"></div>
+
+        <ul>
+          <li>✓ Terbuka untuk semua peserta</li>
+          <li>✓ Mengikuti seluruh sesi workshop</li>
+          <li>✓ Mendapatkan e-ticket</li>
+        </ul>
+      </div>
+
+      <!-- STUDENT -->
+      <div class="ticket-option-card student-option">
+        <span class="ticket-label">STUDENT</span>
+        <span class="special-label">HARGA KHUSUS</span>
+        <h3>Rp60.000</h3>
+        <p class="ticket-desc">Khusus pelajar dan mahasiswa.</p>
+
+        <div class="ticket-line"></div>
+
+        <ul>
+          <li>✓ Harga lebih hemat</li>
+          <li>✓ Mengikuti seluruh sesi workshop</li>
+          <li>✓ Mendapatkan e-ticket</li>
+          <li>✓ Menunjukkan kartu pelajar/KTM</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FORMULIR DAN INFORMASI ACARA -->
+  <section class="section registration-layout">
+
+    <div class="registration-form">
+      <p class="eyebrow">01 — REGISTRATION FORM</p>
+      <h2>Formulir <em>Pendaftaran.</em></h2>
+
+      <form id="registrationForm">
+        <label for="nama">Nama Lengkap</label>
+        <input type="text" id="nama" placeholder="Masukkan nama lengkap" required>
+
+        <label for="email">Alamat Email</label>
+        <input type="email" id="email" placeholder="nama@email.com" required>
+
+        <label for="whatsapp">Nomor WhatsApp</label>
+        <input type="tel" id="whatsapp" placeholder="Contoh: 081234567890" required>
+
+        <label for="jenisTiket">Jenis Tiket</label>
+        <select id="jenisTiket" required>
+          <option value="Regular">Regular - Rp75.000</option>
+          <option value="Student">Student - Rp60.000</option>
+        </select>
+
+        <label for="jumlah">Jumlah Tiket</label>
+        <input type="number" id="jumlah" min="1" max="5" value="1" required>
+
+        <div class="total-box">
+          <span>Total Pembayaran</span>
+          <strong id="totalHarga">Rp75.000</strong>
+        </div>
+
+        <button type="submit" class="btn submit-btn">
+          Daftar & Pesan Tiket ↗
+        </button>
+
+        <p class="form-note">
+          *Pendaftaran ini merupakan simulasi pemesanan tiket untuk project UAS.
+        </p>
+      </form>
+
+      <div id="successMessage" class="success-message" hidden></div>
+    </div>
+
+    <!-- INFORMASI WORKSHOP -->
+    <aside class="ticket-card">
+      <p class="eyebrow">YOUR EVENT</p>
+      <h2>ARTORA<br><em>Creative Workshop.</em></h2>
+
+      <div class="ticket-line"></div>
+
+      <div class="ticket-detail">
+        <span>Tanggal</span>
+        <strong>20 Desember 2026</strong>
+      </div>
+
+      <div class="ticket-detail">
+        <span>Waktu</span>
+        <strong>09.00 – 15.00 WIB</strong>
+      </div>
+
+      <div class="ticket-detail">
+        <span>Lokasi</span>
+        <strong>Tangerang</strong>
+      </div>
+
+      <div class="ticket-line"></div>
+
+      <p class="ticket-note">
+        Belajar, bereksperimen, dan ciptakan karya visualmu bersama kami.
+      </p>
+    </aside>
+
+  </section>
+
+  <!-- E-TICKET DIGITAL -->
+  <section class="eticket-section" id="eticketSection" hidden>
+    <div class="eticket-heading">
+      <p class="eyebrow">YOUR DIGITAL TICKET</p>
+      <h2>Pendaftaran <em>Berhasil!</em></h2>
+      <p>Simpan tiket ini sebagai bukti pendaftaran workshop ARTORA.</p>
+    </div>
+
+    <div class="eticket" id="eticket">
+      <div class="eticket-top">
+        <div>
+          <span class="eticket-label">CREATIVE WORKSHOP</span>
+          <h2>ARTORA<span>.</span></h2>
+        </div>
+        <span class="ticket-status">CONFIRMED</span>
+      </div>
+
+      <div class="eticket-divider"></div>
+
+      <p class="eticket-label">NAMA PESERTA</p>
+      <h3 id="ticketNama">Nama Peserta</h3>
+
+      <div class="eticket-details">
+        <div>
+          <span class="eticket-label">KODE BOOKING</span>
+          <strong id="ticketKode">DD000000</strong>
+        </div>
+        <div>
+          <span class="eticket-label">JENIS TIKET</span>
+          <strong id="ticketJenis">Regular</strong>
+        </div>
+        <div>
+          <span class="eticket-label">JUMLAH TIKET</span>
+          <strong id="ticketJumlah">1</strong>
+        </div>
+        <div>
+          <span class="eticket-label">TOTAL PEMBAYARAN</span>
+          <strong id="ticketTotal">Rp75.000</strong>
+        </div>
+        <div>
+          <span class="eticket-label">TANGGAL</span>
+          <strong>20 Desember 2026</strong>
+        </div>
+        <div>
+          <span class="eticket-label">WAKTU</span>
+          <strong>09.00 WIB</strong>
+        </div>
+      </div>
+
+      <div class="eticket-divider"></div>
+      <p class="eticket-footer">Tangerang · ARTORA Workshop 2026</p>
+    </div>
+
+    <button type="button" class="btn print-ticket" onclick="printTicket()">
+      Cetak E-ticket ↗
+    </button>
+
+    <a href="peserta.html" class="btn-outline ticket-dashboard-link">
+      Lihat Data Peserta
+    </a>
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

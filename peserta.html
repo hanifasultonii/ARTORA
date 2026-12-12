@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Peserta - ARTORA</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+</head>
+<body class="participants-page">
+
+<header class="navbar">
+  <a href="index.html" class="logo">ARTORA<span>.</span></a>
+
+  <nav>
+    <a href="index.html">Beranda</a>
+    <a href="jadwal.html">Jadwal</a>
+    <a href="pendaftaran.html">Pendaftaran</a>
+    <a href="peserta.html" class="active">Peserta</a>
+  </nav>
+</header>
+
+<main>
+  <section class="page-heading">
+    <p class="eyebrow">PARTICIPANT DASHBOARD</p>
+    <h1>Data <em>Peserta.</em></h1>
+    <p>Informasi peserta yang telah mendaftar workshop ARTORA.</p>
+  </section>
+
+  <section class="section participants-section">
+    <div class="dashboard-grid">
+      <div class="dashboard-card">
+        <span>Total Peserta</span>
+        <strong id="totalPeserta">0</strong>
+      </div>
+
+      <div class="dashboard-card">
+        <span>Total Tiket</span>
+        <strong id="totalTiket">0</strong>
+      </div>
+
+      <div class="dashboard-card">
+        <span>Total Pendapatan</span>
+        <strong id="totalPendapatan">Rp0</strong>
+      </div>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Nama</th>
+            <th>Email</th>
+            <th>Tiket</th>
+            <th>Jumlah</th>
+            <th>Total</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+        <tbody id="participantList">
+          <tr>
+            <td colspan="6" class="empty-data">
+              Belum ada peserta yang mendaftar.
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
